@@ -32,11 +32,10 @@
 
 | File | Description |
 |---|---|
-| screenshot-1.png | First system screenshot |
-| screenshot-2.png | Second system screenshot |
-| screenshot-3.png | Third system screenshot |
-| phase-board.drawio | Editable SDLC phase board |
-| phase-board.png | Exported phase board |
+| home.png | First system screenshot |
+| exploreplaylist.png | Second system screenshot |
+| interaction.png | Third system screenshot |
+
 
 ## Report
 

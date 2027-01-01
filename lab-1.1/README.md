@@ -32,9 +32,9 @@
 
 | File | Description |
 |---|---|
-| home.png | First system screenshot |
-| exploreplaylist.png | Second system screenshot |
-| interaction.png | Third system screenshot |
+| photos/exploreplaylist.png | First system screenshot |
+| photos/exploreplaylist.png | Second system screenshot |
+| photos/interaction.png | Third system screenshot |
 
 
 ## Report

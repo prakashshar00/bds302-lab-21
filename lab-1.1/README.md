@@ -32,7 +32,7 @@
 
 | File | Description |
 |---|---|
-| photos/exploreplaylist.png | First system screenshot |
+|lab-1.1/photos/exploreplaylist.png | First system screenshot |
 | photos/exploreplaylist.png | Second system screenshot |
 | photos/interaction.png | Third system screenshot |
 

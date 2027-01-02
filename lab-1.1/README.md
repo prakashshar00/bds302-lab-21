@@ -32,14 +32,18 @@
 
 | File | Description |
 |---|---|
-|lab-1.1/photos/exploreplaylist.png | First system screenshot |
-| photos/exploreplaylist.png | Second system screenshot |
-| photos/interaction.png | Third system screenshot |
+|<img width="1920" height="1080" alt="home" src="https://github.com/user-attachments/assets/78382ceb-172a-4b96-b3ad-84b323adf943" />
+ | Home page screenshot |
+| <img width="1920" height="1080" alt="exploreplaylist" src="https://github.com/user-attachments/assets/d09019e6-e937-4331-b416-0cd0a0aa5115" />
+ | playlist screenshot |
+| <img width="1920" height="1080" alt="interaction" src="https://github.com/user-attachments/assets/edb0feb1-bd48-419d-aa77-04aa074029c7" />
+ | interaction screenshot |
 
 
 ## Report
 
-Final PDF: `BDS302_Lab-1.1_21.pdf`
+Final PDF: `[BDS302_Lab-1.1_21_.pdf](https://github.com/user-attachments/files/37100125/BDS302_Lab-1.1_21_.pdf)
+`
 
 ---
 
